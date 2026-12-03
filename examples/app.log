@@ -1,0 +1,300 @@
+2026-12-01T10:00:00 INFO handled request 3471
+2026-12-01T10:00:01 INFO handled request 1791
+2026-12-01T10:00:02 ERROR upstream timeout after 32s on shard 2
+2026-12-01T10:00:03 INFO handled request 1950
+2026-12-01T10:00:04 INFO handled request 4517
+2026-12-01T10:00:05 ERROR upstream timeout after 31s on shard 7
+2026-12-01T10:00:06 ERROR upstream timeout after 30s on shard 9
+2026-12-01T10:00:07 INFO handled request 3028
+2026-12-01T10:00:08 INFO handled request 2013
+2026-12-01T10:00:09 INFO handled request 7499
+2026-12-01T10:00:10 ERROR upstream timeout after 30s on shard 1
+2026-12-01T10:00:11 INFO handled request 3181
+2026-12-01T10:00:12 WARN retry 1 for request 9858
+2026-12-01T10:00:13 ERROR upstream timeout after 31s on shard 9
+2026-12-01T10:00:14 INFO handled request 3961
+2026-12-01T10:00:15 ERROR upstream timeout after 32s on shard 4
+2026-12-01T10:00:16 INFO handled request 9974
+2026-12-01T10:00:17 INFO handled request 1976
+2026-12-01T10:00:18 INFO handled request 9133
+2026-12-01T10:00:19 INFO handled request 8005
+2026-12-01T10:00:20 INFO handled request 8628
+2026-12-01T10:00:21 INFO handled request 8424
+2026-12-01T10:00:22 INFO handled request 5070
+2026-12-01T10:00:23 INFO handled request 4999
+2026-12-01T10:00:24 ERROR upstream timeout after 31s on shard 9
+2026-12-01T10:00:25 INFO handled request 6627
+2026-12-01T10:00:26 INFO handled request 5717
+2026-12-01T10:00:27 INFO handled request 2199
+2026-12-01T10:00:28 ERROR upstream timeout after 31s on shard 3
+2026-12-01T10:00:29 INFO handled request 3490
+2026-12-01T10:00:30 INFO handled request 7909
+2026-12-01T10:00:31 ERROR upstream timeout after 32s on shard 2
+2026-12-01T10:00:32 INFO handled request 6140
+2026-12-01T10:00:33 INFO handled request 6737
+2026-12-01T10:00:34 INFO handled request 8474
+2026-12-01T10:00:35 ERROR upstream timeout after 30s on shard 5
+2026-12-01T10:00:36 INFO handled request 2064
+2026-12-01T10:00:37 ERROR upstream timeout after 32s on shard 5
+2026-12-01T10:00:38 INFO handled request 8301
+2026-12-01T10:00:39 WARN retry 2 for request 6685
+2026-12-01T10:00:40 ERROR upstream timeout after 31s on shard 6
+2026-12-01T10:00:41 WARN retry 1 for request 9088
+2026-12-01T10:00:42 ERROR upstream timeout after 31s on shard 3
+2026-12-01T10:00:43 INFO handled request 7519
+2026-12-01T10:00:44 INFO handled request 9134
+2026-12-01T10:00:45 ERROR upstream timeout after 31s on shard 7
+2026-12-01T10:00:46 INFO handled request 3243
+2026-12-01T10:00:47 INFO handled request 5561
+2026-12-01T10:00:48 INFO handled request 6878
+2026-12-01T10:00:49 INFO handled request 7233
+2026-12-01T10:00:50 INFO handled request 3472
+2026-12-01T10:00:51 ERROR upstream timeout after 30s on shard 4
+2026-12-01T10:00:52 INFO handled request 1197
+2026-12-01T10:00:53 INFO handled request 3987
+2026-12-01T10:00:54 WARN retry 1 for request 3386
+2026-12-01T10:00:55 INFO handled request 7049
+2026-12-01T10:00:56 INFO handled request 6220
+2026-12-01T10:00:57 INFO handled request 9445
+2026-12-01T10:00:58 INFO handled request 1884
+2026-12-01T10:00:59 INFO handled request 7428
+2026-12-01T10:01:00 INFO handled request 7457
+2026-12-01T10:01:01 ERROR upstream timeout after 32s on shard 7
+2026-12-01T10:01:02 ERROR upstream timeout after 30s on shard 4
+2026-12-01T10:01:03 INFO handled request 2801
+2026-12-01T10:01:04 INFO handled request 1861
+2026-12-01T10:01:05 ERROR upstream timeout after 32s on shard 3
+2026-12-01T10:01:06 INFO handled request 6957
+2026-12-01T10:01:07 INFO handled request 2152
+2026-12-01T10:01:08 INFO handled request 7164
+2026-12-01T10:01:09 ERROR disk quota exceeded for tenant 132
+2026-12-01T10:01:10 INFO handled request 6966
+2026-12-01T10:01:11 INFO handled request 2889
+2026-12-01T10:01:12 INFO handled request 8634
+2026-12-01T10:01:13 INFO handled request 6109
+2026-12-01T10:01:14 ERROR upstream timeout after 30s on shard 6
+2026-12-01T10:01:15 INFO handled request 8841
+2026-12-01T10:01:16 INFO handled request 3645
+2026-12-01T10:01:17 INFO handled request 4362
+2026-12-01T10:01:18 INFO handled request 9654
+2026-12-01T10:01:19 INFO handled request 9899
+2026-12-01T10:01:20 INFO handled request 9652
+2026-12-01T10:01:21 WARN retry 3 for request 2491
+2026-12-01T10:01:22 INFO handled request 5278
+2026-12-01T10:01:23 INFO handled request 3736
+2026-12-01T10:01:24 INFO handled request 4650
+2026-12-01T10:01:25 INFO handled request 9236
+2026-12-01T10:01:26 INFO handled request 4654
+2026-12-01T10:01:27 INFO handled request 4197
+2026-12-01T10:01:28 INFO handled request 7564
+2026-12-01T10:01:29 INFO handled request 4714
+2026-12-01T10:01:30 WARN retry 2 for request 6825
+2026-12-01T10:01:31 INFO handled request 1457
+2026-12-01T10:01:32 INFO handled request 8737
+2026-12-01T10:01:33 WARN retry 3 for request 6640
+2026-12-01T10:01:34 INFO handled request 6726
+2026-12-01T10:01:35 INFO handled request 6974
+2026-12-01T10:01:36 ERROR upstream timeout after 30s on shard 4
+2026-12-01T10:01:37 INFO handled request 6533
+2026-12-01T10:01:38 WARN retry 3 for request 1031
+2026-12-01T10:01:39 INFO handled request 6636
+2026-12-01T10:01:40 INFO handled request 2389
+2026-12-01T10:01:41 INFO handled request 2964
+2026-12-01T10:01:42 INFO handled request 4265
+2026-12-01T10:01:43 INFO handled request 3924
+2026-12-01T10:01:44 INFO handled request 6447
+2026-12-01T10:01:45 ERROR upstream timeout after 32s on shard 7
+2026-12-01T10:01:46 INFO handled request 2391
+2026-12-01T10:01:47 INFO handled request 3785
+2026-12-01T10:01:48 INFO handled request 1451
+2026-12-01T10:01:49 ERROR disk quota exceeded for tenant 159
+2026-12-01T10:01:50 INFO handled request 3394
+2026-12-01T10:01:51 INFO handled request 8771
+2026-12-01T10:01:52 INFO handled request 6741
+2026-12-01T10:01:53 ERROR disk quota exceeded for tenant 170
+2026-12-01T10:01:54 ERROR disk quota exceeded for tenant 101
+2026-12-01T10:01:55 INFO handled request 2683
+2026-12-01T10:01:56 INFO handled request 3281
+2026-12-01T10:01:57 INFO handled request 4191
+2026-12-01T10:01:58 INFO handled request 4457
+2026-12-01T10:01:59 ERROR upstream timeout after 30s on shard 5
+2026-12-01T10:02:00 INFO handled request 6341
+2026-12-01T10:02:01 WARN retry 2 for request 3147
+2026-12-01T10:02:02 ERROR upstream timeout after 32s on shard 6
+2026-12-01T10:02:03 INFO handled request 9466
+2026-12-01T10:02:04 INFO handled request 9219
+2026-12-01T10:02:05 ERROR disk quota exceeded for tenant 119
+2026-12-01T10:02:06 INFO handled request 1306
+2026-12-01T10:02:07 INFO handled request 4000
+2026-12-01T10:02:08 INFO handled request 3454
+2026-12-01T10:02:09 WARN retry 2 for request 2971
+2026-12-01T10:02:10 INFO handled request 6340
+2026-12-01T10:02:11 INFO handled request 9695
+2026-12-01T10:02:12 INFO handled request 2738
+2026-12-01T10:02:13 INFO handled request 1930
+2026-12-01T10:02:14 WARN retry 2 for request 1691
+2026-12-01T10:02:15 INFO handled request 9318
+2026-12-01T10:02:16 INFO handled request 1456
+2026-12-01T10:02:17 INFO handled request 2038
+2026-12-01T10:02:18 INFO handled request 9282
+2026-12-01T10:02:19 INFO handled request 4267
+2026-12-01T10:02:20 INFO handled request 8411
+2026-12-01T10:02:21 INFO handled request 8832
+2026-12-01T10:02:22 INFO handled request 5057
+2026-12-01T10:02:23 INFO handled request 5253
+2026-12-01T10:02:24 INFO handled request 4319
+2026-12-01T10:02:25 INFO handled request 3246
+2026-12-01T10:02:26 INFO handled request 7428
+2026-12-01T10:02:27 INFO handled request 2188
+2026-12-01T10:02:28 INFO handled request 8017
+2026-12-01T10:02:29 ERROR upstream timeout after 32s on shard 5
+2026-12-01T10:02:30 INFO handled request 3530
+2026-12-01T10:02:31 INFO handled request 6999
+2026-12-01T10:02:32 ERROR disk quota exceeded for tenant 117
+2026-12-01T10:02:33 INFO handled request 4597
+2026-12-01T10:02:34 INFO handled request 2542
+2026-12-01T10:02:35 INFO handled request 8983
+2026-12-01T10:02:36 WARN retry 3 for request 4665
+2026-12-01T10:02:37 WARN retry 2 for request 9447
+2026-12-01T10:02:38 INFO handled request 7902
+2026-12-01T10:02:39 WARN retry 2 for request 2510
+2026-12-01T10:02:40 INFO handled request 1319
+2026-12-01T10:02:41 INFO handled request 8514
+2026-12-01T10:02:42 INFO handled request 1296
+2026-12-01T10:02:43 INFO handled request 9477
+2026-12-01T10:02:44 INFO handled request 9392
+2026-12-01T10:02:45 INFO handled request 2848
+2026-12-01T10:02:46 INFO handled request 4744
+2026-12-01T10:02:47 INFO handled request 2716
+2026-12-01T10:02:48 ERROR upstream timeout after 31s on shard 1
+2026-12-01T10:02:49 INFO handled request 3974
+2026-12-01T10:02:50 WARN retry 1 for request 7918
+2026-12-01T10:02:51 INFO handled request 5237
+2026-12-01T10:02:52 INFO handled request 9791
+2026-12-01T10:02:53 INFO handled request 9103
+2026-12-01T10:02:54 INFO handled request 2465
+2026-12-01T10:02:55 WARN retry 3 for request 4003
+2026-12-01T10:02:56 INFO handled request 2186
+2026-12-01T10:02:57 WARN retry 1 for request 2451
+2026-12-01T10:02:58 INFO handled request 2372
+2026-12-01T10:02:59 INFO handled request 4643
+2026-12-01T10:03:00 ERROR upstream timeout after 30s on shard 8
+2026-12-01T10:03:01 ERROR upstream timeout after 32s on shard 7
+2026-12-01T10:03:02 INFO handled request 5388
+2026-12-01T10:03:03 INFO handled request 1707
+2026-12-01T10:03:04 INFO handled request 4906
+2026-12-01T10:03:05 INFO handled request 3645
+2026-12-01T10:03:06 WARN retry 1 for request 4305
+2026-12-01T10:03:07 INFO handled request 5997
+2026-12-01T10:03:08 INFO handled request 4372
+2026-12-01T10:03:09 WARN retry 3 for request 3914
+2026-12-01T10:03:10 WARN retry 1 for request 5103
+2026-12-01T10:03:11 ERROR upstream timeout after 30s on shard 9
+2026-12-01T10:03:12 INFO handled request 4104
+2026-12-01T10:03:13 INFO handled request 5025
+2026-12-01T10:03:14 INFO handled request 2741
+2026-12-01T10:03:15 INFO handled request 8080
+2026-12-01T10:03:16 INFO handled request 9944
+2026-12-01T10:03:17 INFO handled request 7440
+2026-12-01T10:03:18 INFO handled request 6042
+2026-12-01T10:03:19 INFO handled request 4761
+2026-12-01T10:03:20 INFO handled request 3289
+2026-12-01T10:03:21 INFO handled request 6694
+2026-12-01T10:03:22 INFO handled request 3126
+2026-12-01T10:03:23 ERROR upstream timeout after 32s on shard 5
+2026-12-01T10:03:24 INFO handled request 1907
+2026-12-01T10:03:25 ERROR upstream timeout after 31s on shard 9
+2026-12-01T10:03:26 INFO handled request 5619
+2026-12-01T10:03:27 INFO handled request 5801
+2026-12-01T10:03:28 ERROR upstream timeout after 30s on shard 3
+2026-12-01T10:03:29 WARN retry 1 for request 5312
+2026-12-01T10:03:30 INFO handled request 6389
+2026-12-01T10:03:31 INFO handled request 9963
+2026-12-01T10:03:32 INFO handled request 1564
+2026-12-01T10:03:33 INFO handled request 6071
+2026-12-01T10:03:34 WARN retry 1 for request 1017
+2026-12-01T10:03:35 INFO handled request 2374
+2026-12-01T10:03:36 INFO handled request 9237
+2026-12-01T10:03:37 INFO handled request 5066
+2026-12-01T10:03:38 INFO handled request 1081
+2026-12-01T10:03:39 ERROR upstream timeout after 30s on shard 3
+2026-12-01T10:03:40 INFO handled request 1682
+2026-12-01T10:03:41 INFO handled request 5909
+2026-12-01T10:03:42 INFO handled request 4814
+2026-12-01T10:03:43 ERROR upstream timeout after 32s on shard 3
+2026-12-01T10:03:44 INFO handled request 7381
+2026-12-01T10:03:45 INFO handled request 9096
+2026-12-01T10:03:46 ERROR disk quota exceeded for tenant 192
+2026-12-01T10:03:47 INFO handled request 3371
+2026-12-01T10:03:48 ERROR upstream timeout after 32s on shard 9
+2026-12-01T10:03:49 INFO handled request 9282
+2026-12-01T10:03:50 ERROR disk quota exceeded for tenant 167
+2026-12-01T10:03:51 INFO handled request 1263
+2026-12-01T10:03:52 INFO handled request 4767
+2026-12-01T10:03:53 ERROR upstream timeout after 30s on shard 3
+2026-12-01T10:03:54 INFO handled request 2718
+2026-12-01T10:03:55 INFO handled request 8395
+2026-12-01T10:03:56 INFO handled request 1308
+2026-12-01T10:03:57 INFO handled request 5006
+2026-12-01T10:03:58 INFO handled request 1054
+2026-12-01T10:03:59 INFO handled request 2148
+2026-12-01T10:04:00 INFO handled request 9240
+2026-12-01T10:04:01 INFO handled request 2506
+2026-12-01T10:04:02 INFO handled request 2082
+2026-12-01T10:04:03 INFO handled request 8763
+2026-12-01T10:04:04 WARN retry 1 for request 5350
+2026-12-01T10:04:05 WARN retry 1 for request 4780
+2026-12-01T10:04:06 INFO handled request 8542
+2026-12-01T10:04:07 INFO handled request 7267
+2026-12-01T10:04:08 ERROR upstream timeout after 32s on shard 5
+2026-12-01T10:04:09 INFO handled request 4248
+2026-12-01T10:04:10 ERROR upstream timeout after 30s on shard 6
+2026-12-01T10:04:11 WARN retry 3 for request 5987
+2026-12-01T10:04:12 INFO handled request 3186
+2026-12-01T10:04:13 ERROR upstream timeout after 30s on shard 8
+2026-12-01T10:04:14 WARN retry 3 for request 2630
+2026-12-01T10:04:15 INFO handled request 9021
+2026-12-01T10:04:16 WARN retry 3 for request 5678
+2026-12-01T10:04:17 INFO handled request 8640
+2026-12-01T10:04:18 INFO handled request 9996
+2026-12-01T10:04:19 WARN retry 1 for request 8748
+2026-12-01T10:04:20 ERROR upstream timeout after 31s on shard 2
+2026-12-01T10:04:21 INFO handled request 8363
+2026-12-01T10:04:22 INFO handled request 7338
+2026-12-01T10:04:23 WARN retry 1 for request 2222
+2026-12-01T10:04:24 INFO handled request 3322
+2026-12-01T10:04:25 INFO handled request 5289
+2026-12-01T10:04:26 INFO handled request 3172
+2026-12-01T10:04:27 INFO handled request 9335
+2026-12-01T10:04:28 WARN retry 1 for request 6983
+2026-12-01T10:04:29 WARN retry 2 for request 7456
+2026-12-01T10:04:30 ERROR upstream timeout after 30s on shard 8
+2026-12-01T10:04:31 INFO handled request 7642
+2026-12-01T10:04:32 INFO handled request 3305
+2026-12-01T10:04:33 INFO handled request 7162
+2026-12-01T10:04:34 INFO handled request 6428
+2026-12-01T10:04:35 ERROR upstream timeout after 31s on shard 7
+2026-12-01T10:04:36 ERROR disk quota exceeded for tenant 125
+2026-12-01T10:04:37 INFO handled request 5748
+2026-12-01T10:04:38 WARN retry 1 for request 7437
+2026-12-01T10:04:39 INFO handled request 2251
+2026-12-01T10:04:40 INFO handled request 8013
+2026-12-01T10:04:41 INFO handled request 1790
+2026-12-01T10:04:42 WARN retry 1 for request 5679
+2026-12-01T10:04:43 INFO handled request 3439
+2026-12-01T10:04:44 WARN retry 2 for request 8147
+2026-12-01T10:04:45 INFO handled request 4110
+2026-12-01T10:04:46 INFO handled request 8008
+2026-12-01T10:04:47 INFO handled request 7554
+2026-12-01T10:04:48 INFO handled request 9998
+2026-12-01T10:04:49 WARN retry 1 for request 1810
+2026-12-01T10:04:50 INFO handled request 7731
+2026-12-01T10:04:51 INFO handled request 3270
+2026-12-01T10:04:52 INFO handled request 5689
+2026-12-01T10:04:53 INFO handled request 3085
+2026-12-01T10:04:54 WARN retry 2 for request 6630
+2026-12-01T10:04:55 WARN retry 2 for request 5262
+2026-12-01T10:04:56 INFO handled request 4910
+2026-12-01T10:04:57 INFO handled request 7461
+2026-12-01T10:04:58 ERROR upstream timeout after 32s on shard 3
+2026-12-01T10:04:59 ERROR upstream timeout after 32s on shard 8

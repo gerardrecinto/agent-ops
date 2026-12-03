@@ -1,0 +1,1 @@
+Sample directory the agent is allowed to read. app.log is synthetic.

@@ -1,0 +1,11 @@
+groups:
+  - name: agent-ops
+    rules:
+      - alert: AgentRunsFailing
+        expr: sum(rate(agentops_runs_total{status="failed"}[10m])) / clamp_min(sum(rate(agentops_runs_total[10m])), 1e-9) > 0.2
+        for: 10m
+        annotations: {summary: "More than 20% of agent runs failed in 10 minutes"}
+      - alert: AgentToolErrors
+        expr: sum by (tool) (rate(agentops_tool_calls_total{status="error"}[10m])) > 0
+        for: 15m
+        annotations: {summary: "Tool {{ $labels.tool }} is erroring"}

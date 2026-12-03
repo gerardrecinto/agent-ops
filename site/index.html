@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>agent-ops</title>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;color:#1b1f24}
+code,pre{background:#f3f4f6;border-radius:4px}pre{padding:1rem;overflow:auto}code{padding:.1rem .3rem}a{color:#0b5cad}</style></head>
+<body>
+<h1>agent-ops</h1>
+<p>A small agent runtime in Python: a planner, a worker that calls tools with retries, and a reviewer. State lives in SQLite so a crashed run resumes where it stopped. It ships as a container with an HTTP API, Prometheus metrics, alert rules and a Kubernetes manifest.</p>
+<pre>git clone https://github.com/gerardrecinto/agent-ops && cd agent-ops
+python3 -m agentops "summarize errors in app.log and check disk"</pre>
+<h2>Where each part lives</h2>
+<ul>
+<li><b>Planning and tool use:</b> <code>agentops/agents.py</code>, <code>agentops/tools.py</code> (file access confined to one root)</li>
+<li><b>Memory and state:</b> <code>agentops/memory.py</code> (runs, steps, facts; resume skips finished steps)</li>
+<li><b>Orchestration:</b> planner, worker and reviewer roles around a model interface</li>
+<li><b>Service:</b> <code>agentops/server.py</code>, <code>Dockerfile</code>, <code>deploy/k8s.yaml</code></li>
+<li><b>Observability:</b> <code>/metrics</code>, <code>deploy/alerts.yml</code></li>
+<li><b>Checks:</b> 7 tests, 4 evals, container run and manifest validation in CI</li>
+</ul>
+<p>The default model is scripted, so no API key is needed. The live Claude path is written but not run in CI.</p>
+<p><a href="https://github.com/gerardrecinto/agent-ops">Source on GitHub</a></p>
+</body></html>
